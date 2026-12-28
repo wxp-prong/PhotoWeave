@@ -19,7 +19,7 @@ from .video import encoder
 
 def main():
     root = tk.Tk()
-    root.title("拾影   /   照片汇聚工作室")
+    root.title("拾影 · PhotoWeave   /   照片汇聚工作室")
     bg = "#10151e"
     panel = "#1b2330"
     ink = "#edf3fc"
@@ -66,7 +66,7 @@ def main():
     side.pack(side="left", fill="y")
     main = tk.Frame(root, bg=bg, padx=20, pady=16)
     main.pack(side="left", expand=True, fill="both")
-    label(side, "拾影    /    照片汇聚", mint, 16).pack(fill="x", pady=(0, 12))
+    label(side, "拾影 · PhotoWeave", mint, 16).pack(fill="x", pady=(0, 12))
     label(main, "动画预览     ·     16 : 9", ink, 14).pack(fill="x", pady=(0, 12))
     view = tk.Label(
         main,

@@ -1,3 +1,3 @@
-"""Shiying • local photo mosaic animation."""
+"""PhotoWeave • local photo mosaic animation."""
 
 __version__ = "0.1.0"

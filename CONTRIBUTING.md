@@ -22,6 +22,6 @@ To replace the public demo, update `docs/preview.webp` and `docs/preview.png`, t
 
 ## Windows build
 
-Run `.\.venv\Scripts\python.exe -m PyInstaller Shiying.spec`. Keep `dist/Shiying/Shiying.exe` together with its `_internal` folder. Test on a clean desktop using the example files. Check preview, cancel, export and playback. Review [third-party components](THIRD_PARTY.md) before distributing the bundle.
+Run `.\.venv\Scripts\python.exe -m PyInstaller PhotoWeave.spec`. Keep `dist/PhotoWeave/PhotoWeave.exe` together with its `_internal` folder. Test on a clean desktop using the example files. Check preview, cancel, export and playback. Review [third-party components](THIRD_PARTY.md) before distributing the bundle.
 
 Submit small changes with tests. Use generated images for bug reports and remove private paths or photos from logs and screenshots.

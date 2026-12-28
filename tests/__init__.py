@@ -1,1 +1,1 @@
-"""Shiying regression tests."""
+"""PhotoWeave regression tests."""

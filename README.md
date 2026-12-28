@@ -1,4 +1,4 @@
-# 拾影 · Shiying
+# 拾影 · PhotoWeave
 
 [English](README.en.md) · [开发与测试](CONTRIBUTING.md) · [第三方组件](THIRD_PARTY.md)
 

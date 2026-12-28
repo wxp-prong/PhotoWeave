@@ -1,8 +1,8 @@
-# Shiying · Photo mosaic animation
+# PhotoWeave · Photo mosaic animation
 
 [中文](README.md) · [Development](CONTRIBUTING.md) · [Dependencies](THIRD_PARTY.md)
 
-Start on one photo, pull back into a wall of pictures, then watch alternating rows slide into place around a focus point. A second image fills the frame at the end. Shiying is a Windows desktop app with a Chinese interface. It processes images locally.
+Start on one photo, pull back into a wall of pictures, then watch alternating rows slide into place around a focus point. A second image fills the frame at the end. PhotoWeave is a Windows desktop app with a Chinese interface. It processes images locally.
 
 ![Opening, wall, assembly and final frame](docs/preview.webp)
 
