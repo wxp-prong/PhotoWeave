@@ -1,5 +1,6 @@
 numpy==2.5.4
-Pillow==12.3.0
+Pillow==13.0.0
+pillow-heif==1.9.0
 moderngl==5.13.0
 glcontext==3.3.0
 imageio-ffmpeg==0.8.2

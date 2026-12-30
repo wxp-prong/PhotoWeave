@@ -22,6 +22,7 @@ examples/generated/
 *.bmp
 *.tiff
 *.heic
+*.heif
 *.tif
 !docs/preview.png
 !docs/preview.webp

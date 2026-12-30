@@ -6,6 +6,7 @@ The repository contains source and a preview of a rendered photo mosaic. Its MIT
 | --- | --- | --- |
 | [Python](https://www.python.org/) and Tcl/Tk | Runtime and GUI | PSF and included license notices |
 | [NumPy](https://numpy.org/) | Matching and layout | BSD-3-Clause and bundled notices |
+| [pillow-heif](https://github.com/bigcat88/pillow_heif) | HEIC / HEIF loading | BSD-3-Clause for the binding. Check bundled libheif, libde265, x265 and runtime licenses separately before binary distribution. |
 | [Pillow](https://python-pillow.org/) | Image processing | MIT-CMU |
 | [ModernGL](https://github.com/moderngl/moderngl) and [glcontext](https://github.com/moderngl/glcontext) | GPU rendering | MIT |
 | [imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg) | Encoder wrapper | BSD-2-Clause |

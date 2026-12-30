@@ -4,6 +4,8 @@ from PyInstaller.utils.hooks import collect_all
 datas = [('shiying/shaders/*.glsl', 'shiying/shaders')]
 binaries = []
 hiddenimports = ['PIL._tkinter_finder']
+tmp_ret = collect_all('pillow_heif')
+datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
 tmp_ret = collect_all('glcontext')
 datas += tmp_ret[0]; binaries += tmp_ret[1]; hiddenimports += tmp_ret[2]
 tmp_ret = collect_all('imageio_ffmpeg')

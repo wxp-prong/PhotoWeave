@@ -12,7 +12,7 @@ from tkinter import messagebox, ttk
 import moderngl as gl
 from PIL import Image, ImageTk
 
-from .photos import load
+from .photos import IMAGE_PATTERN, MAX_TILES, folder_images, load
 from .renderer import TIMELINE_SECONDS, build
 from .video import encoder
 
@@ -80,7 +80,10 @@ def main():
     box.pack_propagate(False)
     view.pack(fill="both", expand=True)
     status = label(
-        main, "支持 JPG、PNG、WEBP、BMP、TIFF。小照片最多均匀抽取 512 张。", dim, 9
+        main,
+        "支持 HEIC、HEIF、JPG、PNG、WEBP、BMP、TIFF。最多抽取 512 张小照片。",
+        dim,
+        9,
     )
 
     def report(s):
@@ -101,18 +104,17 @@ def main():
         nonlocal first, last, files, assets
         if busy:
             return
-        opts = {"filetypes": [("图片", "*.jpg *.jpeg *.png *.webp *.bmp *.tif *.tiff")]}
+        opts = {"filetypes": [("图片", IMAGE_PATTERN)]}
         if k == 3:
             folder = fd.askdirectory()
             if not folder:
                 return
-            chosen = [
-                x
-                for x in Path(folder).iterdir()
-                if x.suffix.lower()
-                in [".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tif", ".tiff"]
-                and x.is_file()
-            ]
+            chosen = folder_images(Path(folder))
+            if not chosen:
+                messagebox.showinfo(
+                    "拾影", "这个文件夹中没有支持的图片，请选择直接存放照片的文件夹。"
+                )
+                return
         elif k == 1:
             chosen = list(map(Path, fd.askopenfilenames(**opts)))
         else:
@@ -209,9 +211,13 @@ def main():
             w,
             h,
         )
-        report(
-            f"已载入 {len(assets[1][0])} 张小照片    ·    {int(grid.get()) ** 2:,} 个位置    ·    首尾素材已从照片墙排除"
-        )
+        total = len(set(files) - {first, last})
+        loaded = len(assets[1][0])
+        failed = min(MAX_TILES, total) - loaded
+        summary = f"已载入 {loaded} 张小照片 · 读取失败 {failed} 张 · 已排除首尾文件"
+        if total > MAX_TILES:
+            summary += f" · 从 {total} 张中抽取 {MAX_TILES} 张"
+        report(summary)
 
     def lock(on):
         nonlocal busy, playing

@@ -27,6 +27,8 @@ python -m venv .venv
 4. Click 生成预览 to preview. Jump to 结尾 and click the subject to set the focus. Press 播放 to play. Regenerate after changing parameters.
 5. Click 导出 MP4 to save a silent 16:9 H.264 video. Choose 720p or 1080p and 24–60 fps.
 
+All three inputs accept HEIC / HEIF (primary still image), JPEG, PNG, WebP, BMP and TIFF. Reinstall dependencies after upgrading the source or replace the complete application folder if using a packaged build.
+
 Controls from top to bottom set grid width, travel distance, tile texture, vertical crop, duration, resolution and frame rate. The default grid has 7,225 positions. The app samples up to 512 unique file paths from one folder level, excludes the opening and closing paths, skips unreadable tiles and reuses tiles. Reduce the collection size if GPU texture allocation fails.
 
 The original code uses the [MIT license](LICENSE). Review [third-party components](THIRD_PARTY.md) before distributing binaries.
